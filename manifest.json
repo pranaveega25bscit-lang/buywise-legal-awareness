@@ -1,0 +1,49 @@
+﻿{
+  "id": "/",
+  "name": "BUYWISE – Legal Awareness for Online Shopping",
+  "short_name": "BUYWISE",
+  "description": "Track online purchases, manage complaints, and learn consumer rights with BUYWISE.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f0f5fb",
+  "theme_color": "#1a56a0",
+  "lang": "en-IN",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Add Purchase",
+      "short_name": "Add Record",
+      "url": "./index.html#records",
+      "description": "Add a new shopping record"
+    },
+    {
+      "name": "Register Complaint",
+      "short_name": "Complaint",
+      "url": "./index.html#complaints",
+      "description": "Register a shopping complaint"
+    }
+  ]
+}

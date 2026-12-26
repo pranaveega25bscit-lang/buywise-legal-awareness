@@ -1,0 +1,1 @@
+http://10.186.118.210:8000/apk/BUYWISE-debug.apk
